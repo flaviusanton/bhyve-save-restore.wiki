@@ -7,7 +7,7 @@ This project is still in its infancy state. As of now, you can checkpoint and re
    `make buildkernel -j9 && make installkernel && make buildworld -j9 && make installworld`
 
 ### Build a ramdisk
-   1. `curl http://swarm.cs.pub.ro/~fanton/ramdisk.mtree`
+   1. `curl http://swarm.cs.pub.ro/~fanton/ramdisk.mtree > ramdisk.mtree`
    1. `makefs -t ffs -B little -o optimization=space -o version=1 ramdisk.img ramdisk.mtree`
 
 ### Prepare bootdir
