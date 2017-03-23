@@ -1,6 +1,8 @@
 Welcome to the bhyve-save-restore wiki!
 
-This project is still in its infancy state. As of now, you can checkpoint and restore VMs with only 1 vCPU and less than 1GB of RAM. In addition, it was only tested with VMs booted from a ramdisk to avoid issues related to disk state.
+### This repo will never be updated. I do further development on this one (bhyve-save-restore branch): https://github.com/flaviusanton/freebsd/tree/bhyve-save-restore
+
+This project is still in its infancy state. As of now, you can checkpoint and restore VMs with only 1 vCPU and less than 3GB of RAM. In addition, it was only tested with VMs booted from a ramdisk to avoid issues related to disk state.
 
 ## Getting Started
 ### Compile everything
